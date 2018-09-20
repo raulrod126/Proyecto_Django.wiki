@@ -1,6 +1,8 @@
 Máquina Virtual
 - ls
 - virtualenv env
+- python 3 -m venv .env "creamos entorno virtual en python3 con el . lo ocultamos"
+- ls -al "visualizamos los archivos ocultos"
 - source env/bin/activate
 - deactivate "desactiva entorno virtual"
 - pip frece "vemos las librerías instaladas en nuestro entorno virtual activo"
