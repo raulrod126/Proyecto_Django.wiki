@@ -13,3 +13,6 @@ Iniciar Proyecto Django
 - Django-admin.py startproject platzigram .
 
 - Python3 manage.py runserver
+
+En el browser colocamos localhost:8000
+
