@@ -18,7 +18,9 @@ En el browser colocamos localhost:8000
 
 22/09/18
 - al ingresar por terminal hay que activar el entorno virtual
+
 source env/bin/activate
 
 - Luego levantamos el servidor
+
 Python3 manage.py runserver
