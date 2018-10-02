@@ -24,3 +24,7 @@ source env/bin/activate
 - Luego levantamos el servidor
 
 Python3 manage.py runserver
+
+01/10/18 - Base de Datos
+
+python3 manage.py migarte  Actualiza la base de datos
