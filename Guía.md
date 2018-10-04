@@ -28,3 +28,21 @@ Python3 manage.py runserver
 01/10/18 - Base de Datos
 
 python3 manage.py migarte  Actualiza la base de datos
+
+Para ejectar Shell de Python
+python3 manage.py shell
+
+Una vez dentro del shell de la aplicación
+from posts.models import User
+
+pablo = User.objects.create(
+     email = 'aaaa@gmail.com',
+     password = '1234',
+     first_name = 'Roberto',
+     last_name = 'Rodri'
+)
+
+Una vez actualizado el valor en la base de datos 
+
+podemos consultar el objeto pablo para los valores asignados
+ - pablo.id / pablo.pk o pablo.email
