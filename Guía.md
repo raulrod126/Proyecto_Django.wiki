@@ -27,10 +27,15 @@ Python3 manage.py runserver
 
 01/10/18 - Base de Datos
 
-python3 manage.py migarte  Actualiza la base de datos
+python3 manage.py migrate  #Actualiza la base de datos
 
-Para ejectar Shell de Python
-python3 manage.py shell
+python3 manage.py makemigrations #Crea el archivo de migración en el proyecto. 
+
+python3 manage.py migrate #Actualizamos la base de datos con los cambios pendientes.  
+
+03/10/2018
+
+python3 manage.py Shell # levanta el Shell de Python
 
 Una vez dentro del shell de la aplicación
 from posts.models import User
@@ -51,3 +56,7 @@ Para modificar una valor en la clase
 pablo.email = 'pollita@iseguros.com
 
 pablo.save()
+
+arturo = User()
+
+
