@@ -46,3 +46,8 @@ Una vez actualizado el valor en la base de datos
 
 podemos consultar el objeto pablo para los valores asignados
  - pablo.id / pablo.pk o pablo.email
+
+Para modificar una valor en la clase
+pablo.email = 'pollita@iseguros.com
+
+pablo.save()
