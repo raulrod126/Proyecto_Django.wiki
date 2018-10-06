@@ -1,3 +1,9 @@
+06/10/2018
+
+python3 manage.py startapp Users
+
+<<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>>
+
 Máquina Virtual
 - ls
 - virtualenv env
