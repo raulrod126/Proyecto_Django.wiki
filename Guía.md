@@ -1,7 +1,11 @@
 07/10/2018
+
+pip install createsuperuser -->> raulrodriguez #zxcvbn12
+
 pip install pillow
 
 06/10/2018
+
 python3 manage.py startapp Users
 
 <<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>><<<>>>
